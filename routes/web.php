@@ -5,7 +5,7 @@ use App\Http\Controllers\StudentController;
 use App\Http\Controllers\AttendanceController;
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('home');
 });
 
 // Rutas de Estudiantes
